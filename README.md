@@ -1,5 +1,7 @@
 # EditSmith
 
+> **Archived on November 15, 2026.** EditSmith is discontinued and is no longer actively maintained. This repository is preserved for reference; the documentation below describes the final implementation.
+
 [![GitHub](https://img.shields.io/badge/GitHub-everettjf%2Feditsmith-181717?logo=github)](https://github.com/everettjf/editsmith)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/eGzEaP6TzR)
 [![Platform](https://img.shields.io/badge/platform-macOS%20%C2%B7%20Xcode-blue)](#requirements)

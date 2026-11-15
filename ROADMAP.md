@@ -1,5 +1,7 @@
 # EditSmith Roadmap
 
+> **Archived on November 15, 2026.** Development has stopped. The roadmap below is retained as historical context and does not represent planned work.
+
 EditSmith aims to become the best programmable text-action tool inside Xcode:
 create an action in Swift or JavaScript, preview its result, and apply it safely
 to the editor buffer.
